@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#073b4c">
+
+    <title>I Will Court You Starting Now 💚</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <div class="hearts-container" id="heartsContainer" aria-hidden="true"></div>
+
+
+    <main class="main-wrapper">
+
+
+        <!-- =========================
+             NAME SCREEN
+        ========================== -->
+
+        <section class="card name-section" id="nameSection">
+
+            <div class="top-mark">✦</div>
+
+            <div class="main-icon">💚</div>
+
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1>I have something special to ask you...</h1>
+
+            <p class="subtitle">
+                I already know who this is for.
+                But before we begin, I'd like you
+                to enter your name.
+            </p>
+
+
+            <form id="nameForm">
+
+                <input
+                    type="text"
+                    id="personName"
+                    class="name-input"
+                    placeholder="Enter your name..."
+                    maxlength="40"
+                    autocomplete="given-name"
+                    required
+                >
+
+                <button class="btn primary-btn" type="submit">
+                    Open my message <span>→</span>
+                </button>
+
+            </form>
+
+
+            <div class="name-divider"></div>
+
+            <p class="tiny-note">
+                Made with sincerity, courage, and a lot of green. 🌿
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             MAIN QUESTION SCREEN
+        ========================== -->
+
+        <section class="card question-section" id="questionSection" hidden>
+
+            <div class="top-mark">✦</div>
+
+            <p class="eyebrow">
+                A LITTLE SOMETHING FROM MY HEART
+            </p>
+
+
+            <h1 id="greeting">
+                I want to court you. 💚
+            </h1>
+
+
+            <p class="subtitle">
+                I don't want to rush anything.
+
+                I simply want the opportunity to
+                get to know you better and show
+                you how sincere my intentions are.
+            </p>
+
+
+
+            <!-- MY INTENTION -->
+
+            <div class="intention-box">
+
+                <div class="intention-icon">🌷</div>
+
+                <div class="intention-content">
+
+                    <h3>A little promise</h3>
+
+                    <p>
+                        Starting now, I'd like to make an effort
+                        to know you, appreciate you, and make
+                        you smile whenever I can.
+
+                        One day at a time, with sincerity
+                        and respect.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- COUNTDOWN -->
+
+            <div class="countdown">
+
+                <div class="countdown-header">
+                    <span>💚</span>
+                    <p>OUR LITTLE COUNTDOWN</p>
+                    <span>💙</span>
+                </div>
+
+
+                <p class="countdown-label" id="countdownLabel">
+                    Counting down to January 11, 2028
+                </p>
+
+
+                <div class="timer">
+
+                    <div class="time-box">
+                        <span id="days">000</span>
+                        <small>Days</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>Hours</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>Minutes</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>Seconds</small>
+                    </div>
+
+                </div>
+
+
+                <p class="countdown-footer">
+                    Every day is another opportunity to show my sincerity. 🌿
+                </p>
+
+            </div>
+
+
+
+            <!-- MAIN IMAGE -->
+
+            <div class="image-wrapper">
+
+                <img
+                    src="love.jpg"
+                    id="mainImage"
+                    class="main-image"
+                    alt="A cute romantic illustration"
+                >
+
+                <div id="imageFallback" class="image-fallback">
+                    🐧💚
+                </div>
+
+            </div>
+
+
+
+            <!-- MAIN QUESTION -->
+
+            <div class="question-content">
+
+                <p class="question-prompt">
+                    So, there's one thing I'd like to ask...
+                </p>
+
+
+                <h2>May I court you?</h2>
+
+
+                <p class="question-description">
+                    No pressure. I just want to be honest
+                    about what I feel and what I hope
+                    we can start building.
+                </p>
+
+
+                <div class="button-stage">
+
+                    <button
+                        class="btn yes-btn"
+                        id="yesBtn"
+                        type="button"
+                    >
+                        YES 💚
+                    </button>
+
+
+                    <button
+                        class="btn no-btn"
+                        id="noBtn"
+                        type="button"
+                    >
+                        NO 💙
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- MESSAGE GENERATOR -->
+
+            <div class="message-section">
+
+                <div class="message-icon">💌</div>
+
+                <div class="message-heading">
+                    LITTLE MESSAGES FOR YOU
+                </div>
+
+
+                <p class="message-description">
+                    A random little reminder of how much
+                    I appreciate you.
+                </p>
+
+
+                <button
+                    class="btn message-btn"
+                    id="messageBtn"
+                    type="button"
+                >
+                    Generate a Message ✨
+                </button>
+
+
+                <div
+                    class="message-box"
+                    id="generatedMessage"
+                    aria-live="polite"
+                ></div>
+
+            </div>
+
+
+
+            <!-- FOOTER -->
+
+            <p class="tiny-note">
+                No matter what your answer is,
+                thank you for taking the time to read this. 💚
+            </p>
+
+
+            <p class="footer-date">
+                JANUARY 11, 2028 · A DATE TO REMEMBER
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

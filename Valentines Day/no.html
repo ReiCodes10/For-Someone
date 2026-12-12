@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#073b4c">
+
+    <title>It's Okay 💙</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+
+        .no-card {
+            padding-top: 50px;
+        }
+
+
+        .no-icon {
+
+            font-size: 85px;
+
+            margin: 20px 0;
+
+            animation: gentleFloat 3s ease-in-out infinite;
+
+            filter:
+                drop-shadow(0 10px 15px rgba(0,0,0,.1));
+
+        }
+
+
+        .no-card h1 {
+            font-size: clamp(3rem, 9vw, 4.2rem);
+        }
+
+
+        .no-subtitle {
+
+            color: var(--muted);
+
+            font-size: .96rem;
+
+            line-height: 1.9;
+
+            max-width: 390px;
+
+            margin: 0 auto 25px;
+
+        }
+
+
+        .respect-message {
+
+            padding: 23px 19px;
+
+            margin: 25px 0;
+
+            background: linear-gradient(
+                135deg,
+                #e8f8f1,
+                #e8f5fc
+            );
+
+            border: 1px solid #d5eee8;
+
+            border-radius: 20px;
+
+            color: #52717d;
+
+            font-size: .91rem;
+
+            line-height: 1.9;
+
+        }
+
+
+        .respect-message strong {
+
+            display: block;
+
+            color: #159b80;
+
+            margin-bottom: 10px;
+
+            font: 800 .83rem "Manrope", sans-serif;
+
+        }
+
+
+        .back-btn {
+
+            display: inline-block;
+
+            text-decoration: none;
+
+            margin-top: 10px;
+
+        }
+
+
+        .footer {
+
+            margin-top: 25px;
+
+            color: #91a6aa;
+
+            font-size: .73rem;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+
+    <div class="ambient ambient-two"></div>
+
+    <div class="hearts-container" id="heartsContainer" aria-hidden="true"></div>
+
+
+    <main class="main-wrapper">
+
+        <section class="card no-card">
+
+
+            <div class="top-mark">✦</div>
+
+
+            <p class="eyebrow">
+                A MESSAGE FROM ME
+            </p>
+
+
+            <div class="no-icon">
+                💙
+            </div>
+
+
+            <h1>
+                It's okay!
+            </h1>
+
+
+            <p class="no-subtitle">
+
+                Thank you for being honest with me.
+
+                I appreciate you taking the time
+                to read everything.
+
+            </p>
+
+
+            <div class="respect-message">
+
+                <strong>
+                    NO HARD FEELINGS. 🌿
+                </strong>
+
+
+                I understand that everyone has their
+                own feelings, choices, and timing.
+
+                I respect your decision, and I don't
+                want you to feel pressured.
+
+                Thank you for allowing me to express
+                what I genuinely feel.
+
+                I still wish you happiness and
+                wonderful days ahead. 💚
+
+            </div>
+
+
+            <a
+                href="index.html"
+                class="btn primary-btn back-btn"
+            >
+                Return to introduction ↩
+            </a>
+
+
+            <p class="footer">
+
+                Made with sincerity, regardless of the answer. 💙
+
+            </p>
+
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        "use strict";
+
+        const container = document.getElementById("heartsContainer");
+
+        const symbols = ["💚", "💙", "✨", "🩵", "🍃"];
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+
+        function createDecoration() {
+
+            if (reducedMotion) return;
+
+            const decoration = document.createElement("span");
+
+            decoration.className = "floating-heart";
+
+            decoration.textContent =
+                symbols[Math.floor(Math.random() * symbols.length)];
+
+            decoration.style.left =
+                Math.random() * 100 + "%";
+
+            decoration.style.fontSize =
+                12 + Math.random() * 14 + "px";
+
+            const duration = 6 + Math.random() * 4;
+
+            decoration.style.animationDuration =
+                duration + "s";
+
+            container.appendChild(decoration);
+
+            setTimeout(() => {
+                decoration.remove();
+            }, duration * 1000);
+
+        }
+
+
+        if (!reducedMotion) {
+
+            setInterval(createDecoration, 850);
+
+        }
+
+    </script>
+
+</body>
+
+</html>

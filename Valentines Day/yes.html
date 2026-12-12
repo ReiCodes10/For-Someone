@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I LOVE UUU 💚</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #d9fff0, #cceeff, #e4ffe8);
+        }
+
+        .love-message {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            animation: popIn 0.8s ease;
+        }
+
+        .love-message h1 {
+            font-size: clamp(3rem, 10vw, 6rem);
+            color: #087f5b;
+            font-weight: 900;
+            text-shadow: 0 5px 20px #8de8c1;
+            animation: heartbeat 1s infinite;
+        }
+
+        .love-message p {
+            font-size: 2rem;
+        }
+
+        .floating-emoji {
+            position: fixed;
+            bottom: -60px;
+            pointer-events: none;
+            z-index: 1;
+            animation: floatUp linear forwards;
+        }
+
+        @keyframes floatUp {
+            from {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-115vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="love-message">
+        <p>💚 🥹 💗</p>
+        <h1>I LOVE UUU</h1>
+        <p>💖 💐 🫶</p>
+    </main>
+
+    <script>
+        const emojis = [
+            "💚", "💗", "💖", "💕", "❤️",
+            "🥹", "😍", "😘", "🫶", "💐",
+            "✨", "💞", "🌷", "💝", "🥰"
+        ];
+
+        function createEmoji() {
+            const emoji = document.createElement("div");
+
+            emoji.className = "floating-emoji";
+            emoji.textContent =
+                emojis[Math.floor(Math.random() * emojis.length)];
+
+            emoji.style.left = Math.random() * 100 + "vw";
+            emoji.style.fontSize = (20 + Math.random() * 35) + "px";
+            emoji.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+            document.body.appendChild(emoji);
+
+            setTimeout(() => {
+                emoji.remove();
+            }, 7000);
+        }
+
+        // Continuous celebration
+        const celebration = setInterval(createEmoji, 100);
+
+        // Extra burst when the page opens
+        for (let i = 0; i < 50; i++) {
+            setTimeout(createEmoji, i * 40);
+        }
+    </script>
+
+</body>
+</html>
